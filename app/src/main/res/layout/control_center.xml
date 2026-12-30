@@ -1,0 +1,7 @@
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:columnCount="2" android:padding="8dp">
+    <TextView android:id="@+id/wifi" android:layout_width="120dp" android:layout_height="96dp" android:layout_margin="6dp" android:background="@drawable/bg_folder" android:gravity="center" android:text="Wi-Fi" android:textColor="#FFFFFF" />
+    <TextView android:id="@+id/bluetooth" android:layout_width="120dp" android:layout_height="96dp" android:layout_margin="6dp" android:background="@drawable/bg_folder" android:gravity="center" android:text="Bluetooth" android:textColor="#FFFFFF" />
+    <TextView android:id="@+id/display" android:layout_width="120dp" android:layout_height="96dp" android:layout_margin="6dp" android:background="@drawable/bg_folder" android:gravity="center" android:text="Brightness" android:textColor="#FFFFFF" />
+    <TextView android:id="@+id/torch" android:layout_width="120dp" android:layout_height="96dp" android:layout_margin="6dp" android:background="@drawable/bg_folder" android:gravity="center" android:text="Flashlight" android:textColor="#FFFFFF" />
+    <TextView android:id="@+id/launcher" android:layout_width="120dp" android:layout_height="96dp" android:layout_margin="6dp" android:background="@drawable/bg_folder" android:gravity="center" android:text="Launcher Settings" android:textColor="#FFFFFF" />
+</GridLayout>

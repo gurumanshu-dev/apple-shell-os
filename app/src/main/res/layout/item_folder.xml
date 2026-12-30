@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_folder" android:gravity="center" android:orientation="vertical" android:paddingBottom="12dp">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/mini1" android:layout_width="44dp" android:layout_height="44dp" android:layout_margin="4dp" android:importantForAccessibility="no" />
+        <ImageView android:id="@+id/mini2" android:layout_width="44dp" android:layout_height="44dp" android:layout_margin="4dp" android:importantForAccessibility="no" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/mini3" android:layout_width="44dp" android:layout_height="44dp" android:layout_margin="4dp" android:importantForAccessibility="no" />
+        <ImageView android:id="@+id/mini4" android:layout_width="44dp" android:layout_height="44dp" android:layout_margin="4dp" android:importantForAccessibility="no" />
+    </LinearLayout>
+    <TextView android:id="@+id/folderName" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:gravity="center" android:maxLines="1" android:textColor="@color/white" android:textSize="12sp" />
+</LinearLayout>
